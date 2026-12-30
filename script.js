@@ -17,3 +17,18 @@ fileInput?.addEventListener('change', () => {
   audio.load();
   audio.play().catch(() => {});
 });
+
+// Fade content in as it scrolls into view
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.section-heading, .session-entry, .wedding-layout > *, .experience > .eyebrow, .experience-row, .experience > .resume-bullets, .resume-details, .about > .eyebrow, .about-layout, .contact > *').forEach((el) => {
+    el.classList.add('reveal');
+    observer.observe(el);
+  });
+}

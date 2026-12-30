@@ -16,3 +16,7 @@
 @media(max-width:700px){.hero{padding-top:32px}.headshot{width:min(100%,300px)}.sessions,.wedding-section,.experience,.about,.contact{padding-top:44px;padding-bottom:44px}}
 .hero-bottom{justify-content:flex-end}.hero .hero-intro{margin:32px 0 0}.wedding-layout .wedding-lead{font-size:18px!important}.track-credit{font-weight:700;margin:22px 0 0}.session-content .track-credit+audio{margin-top:8px}
 .hero .hero-name h1{font-size:clamp(64px,10vw,124px);line-height:.98;letter-spacing:-.075em}.hero h1 span{color:#92928e}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+@media print{.reveal{opacity:1;transform:none}}
+.wedding-layout .watch-link{font-size:18px}
+.wedding-layout p.watch-note{font-size:11px;margin-top:8px}
