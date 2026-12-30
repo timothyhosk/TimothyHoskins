@@ -27,7 +27,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
       observer.unobserve(entry.target);
     });
   }, { rootMargin: '0px 0px -8% 0px' });
-  document.querySelectorAll('.section-heading, .session-entry, .wedding-layout > *, .experience > .eyebrow, .experience-row, .experience > .resume-bullets, .resume-details, .about > .eyebrow, .about-layout, .contact > *').forEach((el) => {
+  document.querySelectorAll('.section-heading, .session-entry, .wedding-layout > *, .experience > .eyebrow, .experience-row, .experience > .resume-bullets, .resume-details, .about > .eyebrow, .about-layout, .contact > *, .course-text').forEach((el) => {
     el.classList.add('reveal');
     observer.observe(el);
   });

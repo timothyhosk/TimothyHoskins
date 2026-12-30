@@ -20,3 +20,9 @@
 @media print{.reveal{opacity:1;transform:none}}
 .wedding-layout .watch-link{font-size:18px}
 .wedding-layout p.watch-note{font-size:11px;margin-top:8px}
+.courses.experience{padding-top:0}.course-text{font-size:14px;line-height:2;color:#70706b;max-width:790px;margin:14px 0 0}
+@media(max-width:480px){.site-header nav{gap:11px;font-size:10px;letter-spacing:.3px}}
+main p strong,main li strong{color:#171717;font-weight:700}
+.about.section-wrap,.courses.section-wrap{width:100%;background:#e9e9e5;padding:56px max(32px,calc((100% - 1120px)/2))}.courses .experience-row{border-color:#cacac4}.courses>.eyebrow{margin-bottom:0}
+@media(max-width:700px){.about.section-wrap,.courses.section-wrap{padding:44px 20px}}
+.about>.eyebrow,.section-heading .eyebrow,.wedding-layout>div>.eyebrow,.experience>.eyebrow,.contact>.eyebrow{font-size:15px;font-weight:500;color:#4f4f4b}
