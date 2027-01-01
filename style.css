@@ -26,3 +26,20 @@ main p strong,main li strong{color:#171717;font-weight:700}
 .about.section-wrap,.courses.section-wrap{width:100%;background:#e9e9e5;padding:56px max(32px,calc((100% - 1120px)/2))}.courses .experience-row{border-color:#cacac4}.courses>.eyebrow{margin-bottom:0}
 @media(max-width:700px){.about.section-wrap,.courses.section-wrap{padding:44px 20px}}
 .about>.eyebrow,.section-heading .eyebrow,.wedding-layout>div>.eyebrow,.experience>.eyebrow,.contact>.eyebrow{font-size:15px;font-weight:500;color:#4f4f4b}
+.banner{position:relative;clip-path:inset(0);height:calc(100vh - 78px);min-height:520px;display:flex;align-items:center;color:#fff}
+.banner-bg{position:fixed;top:0;left:0;width:100%;height:100vh;height:100lvh;object-fit:cover;object-position:46% center}
+.banner:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000000a6 0,#00000059 28%,transparent 46%)}
+.banner-text{position:relative;z-index:1}.banner h1{font-size:clamp(52px,8vw,108px);line-height:.98;letter-spacing:-.075em;font-weight:600;margin:0}.banner h1 span{color:#c9c9c4}
+.banner .hero-intro{color:#fff;max-width:330px;margin:24px 0 0;text-shadow:0 1px 8px #000a}.banner .hero-intro br{display:block;content:"";margin-bottom:8px}.banner p strong{color:#fff}
+.banner .round-link{position:absolute;z-index:1;right:32px;bottom:28px;background:#00000066;border-color:#fff8}
+.banner-rule .hero-rule{margin:0;border-top:0;padding:16px 0}
+.about .headshot{width:min(100%,260px);margin-top:32px}
+@media(max-width:700px){.banner{height:calc(100svh - 68px);align-items:flex-end}.banner-text{padding-bottom:96px}.banner:after{background:linear-gradient(0deg,#000000cc 0,#00000080 30%,transparent 55%)}.banner .round-link{right:20px;bottom:20px}}
+.site-header{position:sticky;top:0;z-index:20}html{scroll-padding-top:78px}.banner-bg{top:78px;height:calc(100vh - 78px);height:calc(100lvh - 78px)}
+@media(max-width:700px){html{scroll-padding-top:68px}.banner-bg{top:68px;height:calc(100vh - 68px);height:calc(100lvh - 68px)}}
+.banner-bg{object-position:46% top}
+.banner-bg{object-position:right top}
+@media(max-width:700px){.banner-bg{object-position:66% top}}
+.banner-rule.section-wrap{width:100%;background:#e9e9e5;padding:0 max(32px,calc((100% - 1120px)/2))}
+@media(min-width:701px) and (max-aspect-ratio:6/5){.banner-bg{object-position:51% top}}
+@media(max-width:700px){.banner-rule.section-wrap{padding:0 20px}}
